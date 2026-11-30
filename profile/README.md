@@ -6,7 +6,7 @@
 
 - **Explore requests:** fork the [official Postman collection](https://www.postman.com/magichourhq/magic-hour-api) for image generation, image editing, product-image animation, face swap, lip sync, uploads, and result retrieval.
 - **Build an integration:** follow the [API quickstart](https://docs.magichour.ai/get-started/quick-start), then use the SDK for your language below.
-- **Connect an agent** using the [Magic Hour MCP server URL](https://mcp.magichour.ai/). See the [client setup guide](https://magichour.ai/mcp).
+- **Connect an agent** by adding `https://mcp.magichour.ai/` to your MCP client. See the [client setup guide](https://magichour.ai/mcp).
 - **Work in Codex or Claude Code:** install the [official Magic Hour skills](https://github.com/magichourhq/skills) for image, video and audio workflows. Skills are free to install; generation uses credits.
 
 ## Official libraries and documentation
